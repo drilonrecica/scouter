@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "dev.recica.scouter"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "dev.recica.scouter"
@@ -50,5 +50,5 @@ android {
 dependencies {
     testImplementation("junit:junit:4.13.2")
     // android.jar's org.json is a stub in JVM unit tests; use the real one there.
-    testImplementation("org.json:json:20250517")
+    testImplementation("org.json:json:20260814")
 }
